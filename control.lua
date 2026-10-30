@@ -21,7 +21,7 @@ local function handle_script_events(event)
   elseif effect_id == "rabbasca_on_warp_explosion" then
     local e = event.target_entity
     if not e then return end
-    if e.type == "character" or e.type == "car" or e.type == "spider-vehicle" or e.type == "unit" then
+    if e.type == "character" or e.type == "car" or e.type == "spider-vehicle" or e.type == "unit" or e.type == "spider-unit" then
       local pos_new = { x = e.position.x + math.random(-286, 286), y = e.position.y + math.random(-286, 286) }
       pos_new = e.surface.find_non_colliding_position(e.name, pos_new, 24, 1, true)
       if pos_new then e.teleport(pos_new, nil, true) end

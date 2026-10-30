@@ -1,4 +1,12 @@
 ---------------------------------------------------------------------------------------------------
+Version: 0.24.2
+Date: ????
+  Changes:
+    - Added icon to dummy unit to prevent crashes in other mods
+    - Stompers and strafers are now affected by anomaly leakage's warp effect
+  Bugfixes:
+    - Plant seeds can no longer be put into warp inventory
+---------------------------------------------------------------------------------------------------
 Version: 0.24.1
 Date: 2026-10-29
   Changes:

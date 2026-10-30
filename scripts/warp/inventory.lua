@@ -27,6 +27,7 @@ function M.init_inventory()
         ["spider-unit"] = true,
         ["segmented-unit"] = true,
         ["character"] = true,
+        ["tree"] = true,
     }
     storage.inventory_filter_tiles = {
         ["haronite-plate"] = true,
