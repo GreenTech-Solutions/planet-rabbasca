@@ -31,7 +31,8 @@ local max_energy_threshold = util.parse_energy(Rabbasca.max_energy_device_thresh
 local devices = {["skipped"] = {}, ["too_expensive"] = {}, ["low"] = {}, ["medium"] = {}, ["high"] = {} }
 local function create_variant_by_threshold(thing, low, high, max)
   if thing.energy_source.type ~= "electric" then return end
-  local energy = util.parse_energy(thing.energy_usage or thing.energy_per_rotaion or thing.energy_per_movement or "100GW")
+  local energy = util.parse_energy(thing.energy_usage or thing.energy_per_rotation or thing.energy_per_movement or "100GW")
+  energy = energy + util.parse_energy(thing.energy_source.drain or "0W")
   local setting = (energy > max_energy_threshold and max and { tech = max.tech, cost = max.cost, level = "high" })
               or (energy <= max_energy_threshold and energy > high_energy_threshold and high and { tech = high.tech, cost = high.cost, level = "medium" })
               or (energy <= high_energy_threshold and low and { tech = low.tech, cost = low.cost, level = "low" })
