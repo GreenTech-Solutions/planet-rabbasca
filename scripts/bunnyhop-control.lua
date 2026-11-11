@@ -305,7 +305,6 @@ script.on_event(defines.events.on_rocket_launch_ordered, function(event)
   if not player then return end
   local last_hops = get_hop_data(player)
   last_hops[event.rocket_silo.surface_index] = event.rocket_silo.position
-  game.print(serpent.block(storage.last_bunnyhops))
 end)
 
 commands.add_command("rabbasca_list_bunnyhop_targets", nil, function(command)
