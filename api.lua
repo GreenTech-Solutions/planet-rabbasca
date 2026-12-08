@@ -399,7 +399,7 @@ function Rabbasca.icons(data, expected_icon_size)
                     local shift_a = (entry.shift or {0, 0})
                     local shift_b = (icon.shift or {0, 0})
                     local shift = {shift_a[1] + shift_b[1], shift_a[2] + shift_b[2]}
-                    table.insert(icons, { icon = icon.icon, icon_size = icon_size, tint = entry.tint, shift = shift, scale = scale, default_scale = default_scale, floating = icon.floating, draw_background = icon.draw_background })
+                    table.insert(icons, { icon = icon.icon, icon_size = icon_size, tint = entry.tint or icon.tint, shift = shift, scale = scale, default_scale = default_scale, floating = icon.floating, draw_background = icon.draw_background })
                 end
             elseif entry.proto.icon then
                 local icon_size = entry.proto.icon_size or 64
